@@ -1898,3 +1898,12 @@ a:hover > .lucide-arrow-right {
   border-top: 1px solid var(--border);
   padding: 20px 5% 28px;
 }
+
+/* Prevent header wordmark and menu overlapping on tablet/small laptop widths */
+.wordmark { flex-shrink: 0; white-space: nowrap; }
+.nav-links { gap: clamp(12px, 2.2vw, 36px); margin-left: 24px; min-width: 0; }
+@media (min-width: 768px) and (max-width: 1180px) {
+  .nav-inner { padding: 0 3%; }
+  .wordmark { font-size: 21px; }
+  .nav-links a { letter-spacing: 0.08em; font-size: 10.5px; }
+}
