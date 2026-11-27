@@ -31,3 +31,4 @@
 - Keep trust pages in preview-only features and preserve homepage anchors; public /about, /contact and /privacy provide crawlable information without reshaping the portfolio.
 - Keep trust-page search metadata in trustPageHead with self-referencing canonicals and breadcrumbs; expose the plain-text AI guide through a homepage alternate link and absolute public URLs, because llms.txt is an agent reference rather than an HTML search landing page.
 - Negotiate Markdown only for HTML 404 responses in the existing server wrapper, with Vary: Accept, so browsers and asset/API error behavior remain unchanged.
+- Send security headers (CSP, frame-ancestors, HSTS, nosniff) from the server wrapper in src/lib/security-headers.ts; frame-ancestors keeps the Lovable editor preview allowed, so X-Frame-Options is not used.
