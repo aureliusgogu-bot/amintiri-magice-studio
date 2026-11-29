@@ -1894,6 +1894,9 @@ a:hover > .lucide-arrow-right {
   color: var(--primary);
   text-decoration-color: var(--primary);
 }
+.footer-credit-sep {
+  color: var(--muted-foreground);
+}
 .footer-credit-bar {
   border-top: 1px solid var(--border);
   padding: 20px 5% 28px;

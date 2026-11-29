@@ -1,3 +1,5 @@
+import { Link } from "@tanstack/react-router";
+
 const CREDIT_LABEL = "webdesign.vale";
 const CREDIT_URL = "https://webdesignvale.com/";
 
@@ -8,6 +10,8 @@ const CREDIT_URL = "https://webdesignvale.com/";
 export function FooterCredit() {
   return (
     <p className="footer-credit">
+      <Link to="/privacy">Confidențialitate</Link>
+      <span aria-hidden="true" className="footer-credit-sep"> · </span>
       Site realizat de{" "}
       <a href={CREDIT_URL} target="_blank" rel="noopener">
         {CREDIT_LABEL}
